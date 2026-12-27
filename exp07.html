@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website Navigation</title>
+  <style>
+    .container {
+      border: 1px solid #000;
+      padding: 8px;
+      font-family: "Times New Roman", Times, serif;
+      background-color: #fff;
+    }
+
+    .header {
+      background-color: #d3d3d3;
+      text-align: center;
+      padding: 12px 8px;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .header span {
+      color: red;
+    }
+
+    .nav-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+    }
+
+    .nav-row a {
+      text-decoration: none;
+      color: #0000ee;
+      padding: 6px 8px;
+      font-size: 14px;
+    }
+
+    .nav-row.primary a {
+      background-color: #add8e6;
+    }
+
+    .nav-row.secondary a {
+      background-color: #90ee90;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      My <span>Website</span> Navigation
+    </div>
+
+    <nav class="nav-row primary" aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <nav class="nav-row secondary" aria-label="Account navigation">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#profile">Profile</a>
+      <a href="#messages">Messages</a>
+      <a href="#logout">Logout</a>
+    </nav>
+  </div>
+  <h3>Name: Abhas kashyap</h3>
+<h3>Admission Number: 2026B01010019</h3>
+</body>
+</html>

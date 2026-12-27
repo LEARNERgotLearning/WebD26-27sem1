@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Product Grid</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+      padding: 20px;
+    }
+
+    .grid-section {
+      background-color: #f5f5f5;
+      border: 2px solid #111111;
+      padding: 30px 25px 50px;
+    }
+
+    .grid-section h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 22px;
+    }
+
+    /* Desktop View: 4 Columns */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .product-card {
+      background-color: #ffffff;
+      border-radius: 8px;
+      padding: 20px 15px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    }
+
+    .product-card img {
+      display: block;
+      width: 100%;
+      max-width: 160px;
+      height: 110px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin: 0 auto 12px;
+    }
+
+    .product-card h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    .product-card p {
+      font-size: 13px;
+      color: #666666;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    /* Tablet View: 2 Columns */
+    @media (max-width: 900px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Mobile View: 1 Column */
+    @media (max-width: 500px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="grid-section">
+    <h2>Responsive Product Grid</h2>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsGVOlDft1bvWYUBjjMMMIXuBxVmtMRZCQQJEzoq3qww&s=10" alt="Product 1" />
+        <h3>Product 1</h3>
+        <p>premium classic design</p>
+        <span class="price">₹1499</span>
+      </div>
+
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGjJHmDxJrswO7KxnS7QlpV0O-B2hfU-6y-M_-sdt13w&s=10" alt="Product 2" />
+        <h3>Product 2</h3>
+        <p>perfect blend of style</p>
+        <span class="price">₹799</span>
+      </div>
+
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqV3hmLAQQl5ceDFEeqP0UkW3lCwISY6heThvNLGSTBA&s=10" alt="Product 3" />
+        <h3>Product 3</h3>
+        <p>stylish and modern design.</p>
+        <span class="price">₹1,299</span>
+      </div>
+
+      <div class="product-card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRduyHWThsgq1R5UofFXyPtffwW-Aq-qYqRewQFsNvpGw&s=10" alt="Product 4" />
+        <h3>Product 4</h3>
+        <p>elegant and timeless design.</p>
+        <span class="price">₹999</span>
+      </div>
+    </div>
+  </section>
+  <h3>Name: Abhas kashyap</h3>
+<h3>Admission Number: 2026B01010019</h3>
+
+</body>
+</html>
