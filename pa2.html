@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+        body { background: #fff; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 20px; }
+        .outer-frame {
+            background: #d1d5db; border: 3px solid #9ca3af; border-radius: 26px;
+            padding: 25px; box-shadow: 0 20px 45px rgba(0,0,0,0.2); width: 100%; max-width: 510px;
+        }
+        .form-container {
+            background: #f3e8ff; padding: 35px 40px; border-radius: 16px;
+            border-top: 6px solid #7e22ce; box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+        h2 { text-align: center; color: #581c87; margin-bottom: 25px; font-size: 26px; }
+        .input-group { margin-bottom: 22px; }
+        .input-group label { display: block; font-size: 14px; color: #6b21a8; margin: 0 0 6px -15px; font-weight: bold; }
+        .underline-input {
+            width: 100%; border: none; border-bottom: 2px solid #a855f7;
+            padding: 8px 2px; font-size: 15px; color: #2d3436; background: transparent; outline: none;
+        }
+        .underline-input:focus { border-bottom-color: #581c87; }
+        .gender-options { display: flex; gap: 20px; margin-top: 8px; font-size: 15px; }
+        .gender-options label { margin: 0; font-weight: normal; color: #2d3436; display: flex; align-items: center; gap: 6px; cursor: pointer; }
+        input[type="radio"], input[type="checkbox"] { accent-color: #7e22ce; cursor: pointer; }
+        .terms-box { margin-bottom: 18px; padding: 10px 12px; background: #e9d5ff; border: 1px solid #a855f7; border-radius: 8px; }
+        .terms-box label { display: flex; align-items: center; gap: 10px; font-size: 14px; color: #2d3436; cursor: pointer; }
+        .submit-btn {
+            width: 100%; padding: 13px; background: linear-gradient(90deg, #9333ea, #6b21a8);
+            color: #fff; border: none; border-radius: 8px; font-size: 16px; font-weight: bold;
+            cursor: pointer; margin-top: 6px; box-shadow: 0 6px 15px rgba(126,34,206,0.35);
+        }
+        .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(126,34,206,0.55); }
+
+        h2 {
+      text-align: center;
+      color: white;
+      background-color: black;
+      padding: 12px 5px;
+      font-size: 20px;
+      white-space: nowrap;
+      margin-left: -10px;
+      border-radius: 12px;
+    }
+
+
+    </style>
+</head>
+<body>
+    <div class="outer-frame">
+        <div class="form-container">
+            <h2 style="text-align:center;">Student Registration Form</h2>
+            </nav>
+            <form action="#" method="post">
+                <div class="input-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" class="underline-input" placeholder="Enter your name" required>
+                </div>
+                <div class="input-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" class="underline-input" placeholder="Enter your email" required>
+                </div>
+                <div class="input-group">
+                    <label for="phone">Password</label>
+                    <input type="password" id="phone" name="phone" class="underline-input" placeholder="Enter your password" required>
+                </div>
+                <div class="input-group">
+                    <label>Gender</label>
+                    <div class="gender-options">
+                        <label><input type="radio" name="gender" value="male" required> Male</label>
+                        <label><input type="radio" name="gender" value="female"> Female</label>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="course">Course / Branch</label>
+                    <select id="course" name="course" class="underline-input" required>
+                        <option value="" disabled selected>Select your branch</option>
+                        <option value="cse">B.Tech - Computer Science (CSE)</option>
+                        <option value="it">B.Tech - Information Technology (IT)</option>
+                        <option value="ece">B.Tech - Electronics (ECE)</option>
+                        <option value="me">B.Tech - Mechanical (ME)</option>
+                    </select>
+                </div>
+                <div class="terms-box">
+                    <label for="terms"><input type="checkbox" id="terms" name="terms" required> I agree to the terms and conditions</label>
+                </div>
+                <button type="submit" class="submit-btn">Register Now</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
